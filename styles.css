@@ -400,9 +400,27 @@ main {
 
 /* === Responsive === */
 @media (max-width: 640px) {
+  .nav-wrap {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .brand {
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    width: 100%;
+    gap: 1.25rem;
+  }
+
   .hero {
     padding: 3.75rem 0 3rem;
   }
+
   .section {
     padding: 3rem 0;
   }
