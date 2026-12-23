@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Chosen Craftsmen Co.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Chosen Craftsmen Co. Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="20 320 960 370" width="188" height="72" role="img" aria-label="Chosen Craftsmen Co.">
+          <text x="500" y="442" font-family="'Arvo', 'Roboto Slab', Georgia, serif" font-weight="700" font-size="146" letter-spacing="4" fill="#f4efe6" text-anchor="middle" transform="scale(0.95, 1)" transform-origin="500 442">CHOSEN</text>
+          <text x="500" y="574" font-family="'Arvo', 'Roboto Slab', Georgia, serif" font-weight="700" font-size="146" letter-spacing="2.5" fill="#f4efe6" text-anchor="middle" transform="scale(0.95, 1)" transform-origin="500 574">CRAFTSMEN</text>
+          <rect x="105" y="633" width="293" height="13" fill="#be955b" />
+          <text x="500" y="670" font-family="'Arvo', 'Roboto Slab', Georgia, serif" font-weight="700" font-size="86" letter-spacing="3" fill="#f4efe6" text-anchor="middle" transform="scale(0.95, 1)" transform-origin="500 670">CO.</text>
+          <rect x="602" y="633" width="293" height="13" fill="#be955b" />
+        </svg>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Request an Estimate</h1>
+        <p>Tell us about your project and we will follow up to discuss scope, timeline, and next steps.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <div class="contact-detail">
+              <h4>Service Area</h4>
+              <p>Grants Pass, Medford, White City &amp; Rogue Valley, Oregon</p>
+            </div>
+            <div class="contact-detail">
+              <h4>Email</h4>
+              <p><a href="mailto:hello@chosencraftsmen.com">hello@chosencraftsmen.com</a></p>
+            </div>
+            <div class="contact-detail">
+              <h4>Business Hours</h4>
+              <p>Monday &ndash; Friday: 8:00 AM &ndash; 5:00 PM</p>
+            </div>
+            <div class="card" style="margin-top: 2rem;">
+              <h3>What to include in your message</h3>
+              <ul class="feature-list">
+                <li>Your city or neighborhood</li>
+                <li>Brief description of the work needed</li>
+                <li>Ideal timeframe or target start date</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <!-- To receive form submissions on Netlify, add the attribute: data-netlify="true" to the <form> tag -->
+            <form action="#" method="POST" name="contact">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="service">Project Type</label>
+                <select id="service" name="service">
+                  <option value="Bathroom / Interior Remodel">Bathroom / Interior Remodel</option>
+                  <option value="Custom Tile Work">Custom Tile Work</option>
+                  <option value="Cedar Fence / Gate">Cedar Fence / Gate</option>
+                  <option value="General Home Improvement">General Home Improvement</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Project Details</label>
+                <textarea id="message" name="message" rows="5" placeholder="Share dimensions, goals, or any questions..." required></textarea>
+              </div>
+              <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Chosen Craftsmen Co. &bull; Grants Pass, Oregon</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
