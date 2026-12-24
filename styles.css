@@ -425,3 +425,90 @@ main {
     padding: 3rem 0;
   }
 }
+
+/* === Quick Estimate Photo Nudge === */
+.quick-estimate-nudge {
+  background-color: var(--surface, #1f2226);
+  border: 1px solid var(--border, #32363c);
+  border-left: 4px solid var(--accent, #d89b3c);
+  border-radius: 6px;
+  padding: 2rem;
+  margin: 0 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nudge-copy {
+  flex: 1 1 320px;
+}
+
+.nudge-eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--accent, #d89b3c);
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+
+.nudge-copy h2 {
+  margin: 0 0 0.75rem;
+  color: var(--text, #f5f5f5);
+}
+
+.nudge-copy p {
+  color: var(--text-muted, #c7ccd1);
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.nudge-tips {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: var(--text, #e2e5e8);
+  font-size: 0.95rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.nudge-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 190px;
+}
+
+.nudge-actions a {
+  text-align: center;
+  text-decoration: none;
+  padding: 0.85rem 1.25rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-brass {
+  background-color: var(--accent, #d89b3c);
+  color: #141619;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text, #f5f5f5);
+  border: 1px solid #454a52;
+}
+
+.nudge-actions a:hover {
+  opacity: 0.9;
+  border-color: var(--accent, #d89b3c);
+}
+
+@media (max-width: 640px) {
+  .nudge-actions {
+    width: 100%;
+  }
+}
